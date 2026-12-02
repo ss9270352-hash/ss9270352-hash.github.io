@@ -66,6 +66,8 @@ h3{font:600 1.45rem/1.2 var(--d);margin-bottom:.5rem;text-transform:capitalize}
 .card p{color:var(--mut);font-size:1.02rem}
 .card small{display:inline-block;margin-bottom:.8rem;padding:.15rem .7rem;border:1px solid var(--ln);border-radius:99px;color:var(--p2);font-size:.85rem}
 .card .btn{margin-top:1.2rem;padding:.55rem 1.2rem;font-size:.95rem}
+a.card{display:block;text-decoration:none}
+a.card:hover .btn{transform:translateY(-3px);border-color:var(--p2);box-shadow:0 10px 36px rgba(168,85,247,.5)}
 .about{font:500 clamp(1.4rem,3vw,2.2rem)/1.4 var(--d);max-width:30ch}
 .about-wrap{display:grid;grid-template-columns:1fr 1fr;gap:2rem 4rem;align-items:center}
 @media(max-width:860px){.about-wrap{grid-template-columns:1fr}}
@@ -84,7 +86,7 @@ footer{padding:2.5rem 0 3rem;text-align:center;color:var(--mut);font-size:.95rem
 <a class="skip" href="#about">Skip to content</a>
 <header class="nav"><div class="wrap">
   <a class="logo" href="#top" aria-label="Home">S</a>
-  <nav aria-label="Main"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+  <nav aria-label="Main"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#class-works">Class Works</a><a href="#mini-project">Mini Project</a><a href="#contact">Contact</a></nav>
 </div></header>
 
 <main id="top">
@@ -128,6 +130,32 @@ footer{padding:2.5rem 0 3rem;text-align:center;color:var(--mut);font-size:.95rem
   <span class="tag rv">featured work</span><h2 class="rv">Projects</h2>
   <div class="grid" id="repos"><p style="color:var(--mut)">Loading my latest repositories from GitHub.</p></div>
   <noscript><p><a href="https://github.com/ss9270352-hash">See my projects on GitHub</a></p></noscript>
+</div></section>
+
+<section id="class-works"><div class="wrap">
+  <span class="tag rv">coursework &amp; credentials</span><h2 class="rv">Class Works</h2>
+  <div class="grid">
+    <a class="card rv" href="https://drive.google.com/drive/folders/16btaYgnNTblxQ7uDYd38sF28D0u3x8Yb?usp=sharing" target="_blank" rel="noopener noreferrer">
+      <div class="ic">IBM</div>
+      <small>Google Drive</small>
+      <h3>IBM certificates</h3>
+      <p>View my IBM certificates and completed coursework stored on Google Drive.</p>
+      <span class="btn pri">Open in Google Drive</span>
+    </a>
+  </div>
+</div></section>
+
+<section id="mini-project"><div class="wrap">
+  <span class="tag rv">hands-on build</span><h2 class="rv">Mini Project</h2>
+  <div class="grid">
+    <a class="card rv" href="https://ss9270352-hash.github.io/miniproject1/" target="_blank" rel="noopener noreferrer">
+      <div class="ic">SP</div>
+      <small>Live Demo</small>
+      <h3>SkillPath AI</h3>
+      <p>Job-based skill roadmap generator that transforms a job posting into a personalized skill roadmap with curated learning resources.</p>
+      <span class="btn pri">Open Mini Project</span>
+    </a>
+  </div>
 </div></section>
 
 <section id="contact"><div class="wrap">
